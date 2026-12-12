@@ -1,6 +1,6 @@
 {
-  "versionCode": 290,
-  "versionName": "2.90",
+  "versionCode": 291,
+  "versionName": "2.91",
   "url": "https://github.com/Turboliu4/Hyperdao/releases/latest",
-  "notes": "fix70：修复竖切横中心黑/灰岛框、外屏/内屏充电弹窗裁切与白缝、双岛右端圆角、计时器展开图标缩小及外屏展开出界问题"
+  "notes": "更名 Duodao + 全新扁平矢量图标；修复内外屏快速重开延迟与回桌面横岛残留、封面交接零黑帧；内横竖岛沉浸封面铺满下半部分；优化横排五合一胶囊间距/粗细/真实电量弧；取消应用内单击开控制中心；新增按需导出 .txt 诊断日志"
 }
