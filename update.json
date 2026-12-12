@@ -2,5 +2,5 @@
   "versionCode": 290,
   "versionName": "2.90",
   "url": "https://github.com/Turboliu4/Hyperdao/releases/latest",
-  "notes": ""
+  "notes": "fix70：修复竖切横中心黑/灰岛框、外屏/内屏充电弹窗裁切与白缝、双岛右端圆角、计时器展开图标缩小及外屏展开出界问题"
 }
