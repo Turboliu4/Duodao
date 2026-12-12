@@ -1,8 +1,8 @@
 {
-  "versionCode": 292,
-  "versionName": "2.92",
-  "url": "https://github.com/Turboliu4/Hyperdao/releases/download/v2.92/Duodao-2.92.apk",
-  "apkUrl": "https://github.com/Turboliu4/Hyperdao/releases/download/v2.92/Duodao-2.92.apk",
-  "notes": "新增应用内更新下载；三条加速线路与 GitHub 直连自动切换，安装前校验 SHA-256、包名、版本和原签名。保留 2.91 fix102 修复。",
-  "sha256": "2ea29a21781c5129004e1e37a7c4c931ff830497e1fa2156662486ed56fc15da"
+  "versionCode": 293,
+  "versionName": "2.93",
+  "url": "https://github.com/Turboliu4/Hyperdao/releases/download/v2.93/Duodao-2.93.apk",
+  "apkUrl": "https://github.com/Turboliu4/Hyperdao/releases/download/v2.93/Duodao-2.93.apk",
+  "notes": "修复单音乐岛打开 Apple Music 后外屏和内屏竖屏顶部胶囊停顿；新增应用内软重启。",
+  "sha256": "e1836ddbfed8fa660d134efc0fdd6d939c6c248f8b1548bed71871c30855ab53"
 }
