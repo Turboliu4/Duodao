@@ -1,4 +1,4 @@
-# Hyperdao
+# Duodao
 
 Xiaomi 18 Fold 上的 Duo 式灵动岛模块（LSPosed）。
 
