@@ -1,7 +1,7 @@
 {
-  "versionCode": 294,
-  "versionName": "2.94",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v2.94/Duodao-2.94.apk",
-  "notes": "新增锁屏状态栏隐藏与锁屏胶囊/岛、双岛音乐沉浸满封面、单击胶囊打开控制中心三档开关及 GitHub 主页；修复不开 18duo 软重启胶囊延迟、无百分比电量环不更新、多岛左滑单步恢复及外卖岛遮挡。",
-  "sha256": "49c0add2d880148060fecaf498cd7c86341c478c18ac0ca897b6e8caa39d3d97"
+  "versionCode": 295,
+  "versionName": "2.95",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v2.95/Duodao-2.95.apk",
+  "notes": "单击胶囊打开控制中心支持仅桌面、全部界面、关闭；修复未开启 18duo 时软重启后的胶囊延迟、关闭电量百分比时进度环不更新。",
+  "sha256": "ae5f003335c76b86ba66a44e99f491600563dbcc67decab53f459732e441da7a"
 }
