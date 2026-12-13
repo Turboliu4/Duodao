@@ -2,7 +2,7 @@
 
 Xiaomi 18 Fold 上的 Duo 式灵动岛模块（LSPosed）。
 
-安装包在 [Releases](https://github.com/Turboliu4/Hyperdao/releases) 里下载。
+安装包在 [Releases](https://github.com/Turboliu4/Duodao/releases) 里下载。
 
 ## 更新检查
 
