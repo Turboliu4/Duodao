@@ -2,5 +2,6 @@
   "versionCode": 294,
   "versionName": "2.94",
   "url": "https://github.com/Turboliu4/Hyperdao/releases/download/v2.94/Duodao-2.94.apk",
-  "notes": "修复外卖岛三屏重叠/切字、横切竖副岛闪现、快开模糊红线、宽横岛收起切字、三岛收起强制换位及恢复副岛卡顿，并增强原生加密保护。"
+  "notes": "新增锁屏隐藏原生状态栏与锁屏显示胶囊/岛（含独立开关）、双岛音乐沉浸满封面及 GitHub 主页入口；修复多岛左滑单步恢复、外卖岛遮挡及各类动画跳位闪烁。",
+  "sha256": "361621963d94426115a53680d2c77b846261087b1191871a7d9e0afd8404e143"
 }
