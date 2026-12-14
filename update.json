@@ -1,7 +1,7 @@
 {
-  "versionCode": 296,
-  "versionName": "2.96",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v2.96/Duodao-2.96.apk",
-  "notes": "修复外屏双岛秒表主岛右端的凸角及从桌面进应用时的轮廓异常；改善双岛音乐封面衔接、小爱紧凑岛文字，修复电量读数及内屏切向后胶囊错位。",
-  "sha256": "d983d2d6c426193e0f7a2a06a79dc6a7f2b15f6c428581c4bbc7276ddfc4d792"
+  "versionCode": 297,
+  "versionName": "2.97",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v2.97/Duodao-2.97.apk",
+  "notes": "修复外屏双岛回桌面秒表右端凸角、内屏横转竖音乐岛消失、全屏视频退出后胶囊不恢复，优化隐藏电量数字时圆环从最右侧消耗，加快退出控制中心后胶囊恢复速度，并完善 Root 权限检测与错误提示。",
+  "sha256": "69d14654fb282802ae076b331248ce9f29fdb1e5e16ffdb7a59230aa907b0376"
 }
