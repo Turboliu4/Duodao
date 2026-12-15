@@ -1,7 +1,7 @@
 {
-  "versionCode": 299,
-  "versionName": "2.99",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v2.99/Duodao-2.99.apk",
-  "notes": "修复非沉浸横岛右侧圆角切角与1px交界台阶；新增胶囊双卡4×2信号点阵（内外屏横竖通用）；修复通知消失时胶囊瞬态闪烁；优化KernelSU/Magisk自动授予写入权限与激活写入流程。",
-  "sha256": "5add6bda7251f7b83680a49e50e53ed81624f4b02478ccd4b127a2f1c79f95ab"
+  "versionCode": 300,
+  "versionName": "3.00",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.00/Duodao-3.00.apk",
+  "notes": "五合一胶囊升级三弧Wi-Fi图标；新增侧边栏最近应用开关（含原生风格分割线与回弹动画）；新增切换应用自动恢复已溶解胶囊开关；新增五合一胶囊轻量通知图标开关；修复长按溶解胶囊后息屏解锁导致灵动岛隐身的问题。",
+  "sha256": "aac76c27d2535be77974dab12ecfc067cad36c6d7e18dbe3fe28d716808621d9"
 }
