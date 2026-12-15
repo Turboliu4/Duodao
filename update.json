@@ -1,7 +1,8 @@
 {
-  "versionCode": 297,
-  "versionName": "2.97",
+  "versionCode": 298,
+  "versionName": "2.98",
   "url": "https://github.com/Turboliu4/Duodao/releases/download/v2.97/Duodao-2.97.apk",
   "notes": "修复外屏双岛回桌面秒表右端凸角、内屏横转竖音乐岛消失、全屏视频退出后胶囊不恢复，优化隐藏电量数字时圆环从最右侧消耗，加快退出控制中心后胶囊恢复速度，并修复 KernelSU 下桌面布局备份/恢复的挂载命名空间访问问题。",
-  "sha256": "b63df3f2501f52e110765e19507ff53bd1e1a4ecfba7ccf3888c3cc3c490d1ce"
+  "sha256": "1ed282dbaceba41efdf8187cf57ba88a9975576c37d671ded54391305776cbd0",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v2.98/Duodao-2.98.apk"
 }
