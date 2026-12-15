@@ -1,7 +1,7 @@
 {
-  "versionCode": 300,
-  "versionName": "3.00",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.00/Duodao-3.00.apk",
-  "notes": "五合一胶囊升级三弧Wi-Fi图标；新增侧边栏最近应用开关（含原生风格分割线与回弹动画）；新增切换应用自动恢复已溶解胶囊开关；新增五合一胶囊轻量通知图标开关；修复长按溶解胶囊后息屏解锁导致灵动岛隐身的问题。",
-  "sha256": "aac76c27d2535be77974dab12ecfc067cad36c6d7e18dbe3fe28d716808621d9"
+  "versionCode": 301,
+  "versionName": "3.01",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.01/Duodao-3.01.apk",
+  "notes": "竖岛下方的通知图标下移 6 像素，返回桌面时为通知图标与侧边栏保留间距。侧边栏保留单格最近应用。",
+  "sha256": "f80bba68b6be28a0c49c4c5da8faf1e307a7d77dbd963b210e1f43c73ff1a80f"
 }
