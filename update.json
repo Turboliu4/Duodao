@@ -1,7 +1,7 @@
 {
-  "versionCode": 298,
-  "versionName": "2.98",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v2.98/Duodao-2.98.apk",
-  "notes": "全新扁平化与实时液态玻璃设置界面及全屏4页首次引导；修复横排双岛点击副岛展开收起主副互换问题；优化应用内轻碰/小滑小白条防误切与横岛信息防闪；统一电量圆环从最右侧消耗；微调内屏横岛展开节奏；作者署名更新为小宇。",
-  "sha256": "085fcbdcedd10a79d82661b6f5dc473861c41208479ece07b1d46c4d650de899"
+  "versionCode": 299,
+  "versionName": "2.99",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v2.99/Duodao-2.99.apk",
+  "notes": "修复非沉浸横岛右侧圆角切角与1px交界台阶；新增胶囊双卡4×2信号点阵（内外屏横竖通用）；修复通知消失时胶囊瞬态闪烁；优化KernelSU/Magisk自动授予写入权限与激活写入流程。",
+  "sha256": "5add6bda7251f7b83680a49e50e53ed81624f4b02478ccd4b127a2f1c79f95ab"
 }
