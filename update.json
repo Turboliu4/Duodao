@@ -1,7 +1,8 @@
 {
-  "versionCode": 301,
-  "versionName": "3.01",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.01/Duodao-3.01.apk",
-  "notes": "竖岛下方的通知图标下移 6 像素，返回桌面时为通知图标与侧边栏保留间距。侧边栏保留单格最近应用。",
-  "sha256": "f80bba68b6be28a0c49c4c5da8faf1e307a7d77dbd963b210e1f43c73ff1a80f"
+  "versionCode": 302,
+  "versionName": "3.02",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.02/Duodao-3.02.apk",
+  "notes": "控制中心恢复动画、小窗拖出与收回优化、侧边栏格数可选(仅固定/5/6/7格)、Wi-Fi实时刷新、修复通知图标纯黑与横岛误隐藏",
+  "sha256": "9535be894e9319d220c0aa84bf5f2905e219bf6fd7ce74a5bd2a26934983ec9b",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.02/Duodao-3.02.apk"
 }
