@@ -1,8 +1,9 @@
 {
-  "versionCode": 304,
-  "versionName": "3.04",
+  "versionCode": 305,
+  "versionName": "3.05",
   "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.04/Duodao-3.04.apk",
-  "notes": "1. 打开应用自动检查更新并直接弹窗提示\n2. 更新弹窗支持查看更新日志与实时下载进度\n3. 支持下载完成后直接静默安装，无需跳转系统安装器",
-  "sha256": "b8e4c2928f93fea7c10d2d5190925152f6051d23b28197898968ec43816d8189",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.04/Duodao-3.04.apk"
+  "notes": "优化应用内更新体验与稳定性。",
+  "sha256": "25b8f14e88ac511cb4f8b0e562764db61c69afa17ae88d1b27e0d9aa6417bab0",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.05/Duodao-3.05.apk",
+  "size": 1456180
 }
