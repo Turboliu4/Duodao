@@ -1,8 +1,8 @@
 {
-  "versionCode": 302,
-  "versionName": "3.02",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.02/Duodao-3.02.apk",
-  "notes": "控制中心恢复动画、小窗拖出与收回优化、侧边栏格数可选(仅固定/5/6/7格)、Wi-Fi实时刷新、修复通知图标纯黑与横岛误隐藏",
-  "sha256": "9535be894e9319d220c0aa84bf5f2905e219bf6fd7ce74a5bd2a26934983ec9b",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.02/Duodao-3.02.apk"
+  "versionCode": 303,
+  "versionName": "3.03",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.03/Duodao-3.03.apk",
+  "notes": "1. 小米原生实况岛 5 大类统一适配（全媒体 App 实时封面、全计时/动态文本防闪旧字、长文案通用精简）\n2. 修复超级小爱「等待输入」及同类竖岛文本偏左裁切\n3. 无需隐藏胶囊即可在 LSPosed / 权限弹窗 / 安装器正常勾选点击\n4. 长按隐藏胶囊同步隐藏左上角通知图标条\n5. 新增应用内更新弹窗展示更新日志",
+  "sha256": "8c60a25497222ed4925b8d097d301d82f9c9a105e5c47caa92297a6b69628b43",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.03/Duodao-3.03.apk"
 }
