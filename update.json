@@ -1,8 +1,8 @@
 {
-  "versionCode": 303,
-  "versionName": "3.03",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.03/Duodao-3.03.apk",
-  "notes": "1. 优化各类实况岛通用适配\n2. 修复部分竖岛文字偏左裁切\n3. 修复不隐藏胶囊时部分界面无法点击勾选\n4. 修复隐藏胶囊后左上角通知图标残留\n5. 新增更新日志弹窗提示",
-  "sha256": "8c60a25497222ed4925b8d097d301d82f9c9a105e5c47caa92297a6b69628b43",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.03/Duodao-3.03.apk"
+  "versionCode": 304,
+  "versionName": "3.04",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.04/Duodao-3.04.apk",
+  "notes": "1. 打开应用自动检查更新并直接弹窗提示\n2. 更新弹窗支持查看更新日志与实时下载进度\n3. 支持下载完成后直接静默安装，无需跳转系统安装器",
+  "sha256": "b8e4c2928f93fea7c10d2d5190925152f6051d23b28197898968ec43816d8189",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.04/Duodao-3.04.apk"
 }
