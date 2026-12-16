@@ -1,9 +1,9 @@
 {
-  "versionCode": 305,
-  "versionName": "3.05",
+  "versionCode": 306,
+  "versionName": "3.06",
   "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.04/Duodao-3.04.apk",
-  "notes": "优化应用内更新体验与稳定性。",
-  "sha256": "25b8f14e88ac511cb4f8b0e562764db61c69afa17ae88d1b27e0d9aa6417bab0",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.05/Duodao-3.05.apk",
-  "size": 1456180
+  "notes": "1. 修复部分网络下未能及时检测到新版本的问题，加快检查更新速度；\n2. 应用内全部弹窗升级为液态玻璃风格，与整体界面视觉保持一致。",
+  "sha256": "4dfe9a009b10223a480e9a026f2cf6cccd86984f93cdcd5ac2dc704b79512374",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.06/Duodao-3.06.apk",
+  "size": 1468466
 }
