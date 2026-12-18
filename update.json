@@ -1,9 +1,9 @@
 {
-  "versionCode": 313,
-  "versionName": "3.13",
-  "url": "https://github.com/Turboliu4/Duodao/releases/tag/v3.13",
-  "notes": "- 新增锁屏沉浸音乐页与底部液态玻璃音乐胶囊，支持内外屏横竖屏自适应、旋转黑胶封面、逐字歌词高亮、手势拖动歌词定位、双击封面切换极简黑胶模式，以及点击封面跳转音乐应用。\n- 新增息屏显示（AOD）音乐视图，支持亮屏直达沉浸音乐页与平滑息屏过渡动效。\n- 优化来电与通知提醒岛体验：来电收起后保留头像与联系人信息，高优先级提醒自动置顶显示，并在设置页新增测试消息预览入口。\n- 修复音乐岛收起时进度环延迟消失、竖屏音乐环缺失，以及切歌后偶发封面更新慢或未刷新的问题。\n- 恢复竖排岛与侧边栏、状态胶囊同轴对齐，并在内屏竖排岛设置中新增「竖岛包容前摄进度环」开关。",
-  "sha256": "034bfc4c8a35100b24ec10c7850231b87f2d653af5aed710cb939e9e09727701",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.13/Duodao-3.13.apk",
+  "versionCode": 314,
+  "versionName": "3.14",
+  "url": "https://github.com/Turboliu4/Duodao/releases/tag/v3.14",
+  "notes": "- 修复正常解锁进入内屏桌面时，状态胶囊短暂遮挡侧边栏顶部图标的问题，解锁期间侧边栏会随状态胶囊同步下移避让并平滑回位。\n- 优化锁屏音乐显示策略：只要后台存在音乐应用，锁屏底部始终以液态玻璃音乐胶囊显示；仅在音乐播放中且主动点击底栏胶囊展开后，才启用沉浸音乐页与息屏（AOD）音乐视图，未展开或暂停时息屏保持正常锁屏与常规 AOD 时钟。",
+  "sha256": "a0d1dde8e2f3f7082e40aea2071d24adacc6744807b0070de9758d681492828f",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.14/Duodao-3.14.apk",
   "size": 1696547
 }
