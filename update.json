@@ -1,9 +1,9 @@
 {
-  "versionCode": 306,
-  "versionName": "3.06",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.04/Duodao-3.04.apk",
-  "notes": "1. 修复部分网络下未能及时检测到新版本的问题，加快检查更新速度；\n2. 应用内全部弹窗升级为液态玻璃风格，与整体界面视觉保持一致。",
-  "sha256": "4dfe9a009b10223a480e9a026f2cf6cccd86984f93cdcd5ac2dc704b79512374",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.06/Duodao-3.06.apk",
-  "size": 1468466
+  "versionCode": 312,
+  "versionName": "3.12",
+  "url": "https://github.com/Turboliu4/Duodao/releases/tag/v3.12",
+  "notes": "- 修复解锁后音乐岛重新出现时，封面与时间胶囊重叠的问题。\n- 修复解锁时锁头两侧残留的数字边缘，保留原动效节奏。\n- 外屏、内屏竖屏、内屏横屏均已逐帧复测。",
+  "sha256": "3916ea1825fe4f170eee3d2accddff9c0c6f6c9ea7f92d79b7e82461f6d4a942",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.12/Duodao-3.12.apk",
+  "size": 1573855
 }
