@@ -1,9 +1,9 @@
 {
-  "versionCode": 321,
-  "versionName": "3.21",
-  "url": "https://github.com/Turboliu4/Duodao/releases/tag/v3.21",
-  "notes": "### 锁屏景深壁纸完美适配\n- 修复开启系统锁屏景深效果壁纸后，底部通知胶囊、音乐胶囊以及右下角手电筒和相机按钮被壁纸前景遮挡不显示的问题。\n- 全新分层显示：锁屏大时钟完整保留原生景深穿梭效果（人物或建筑主体自然压在时钟数字前方），同时通知胶囊、音乐胶囊、沉浸音乐页与右下角快捷按钮始终清晰浮于前景之上、交互正常。",
-  "sha256": "cb727ce3619f510e92aae7a848de6cd43f0652c0e4cbe8ca3e67835757944798",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.21/Duodao-3.21.apk",
-  "size": 2085176
+  "versionCode": 323,
+  "versionName": "3.23",
+  "url": "https://github.com/Turboliu4/Duodao/releases/tag/v3.23",
+  "notes": "### 音乐岛封面、进度环与音浪全面升级\n- 彻底修复竖屏与横屏音乐岛切歌后专辑封面不更新的问题，切换不同音乐播放器（如网易云音乐、Apple Music 等）时封面与播放进度实时同步。\n- 全新封面主色提取：音乐岛进度环与实况音浪动画精准还原专辑封面主色（黑白封面自动呈现银白色），不再偏向单一橙色。\n- 进度环统一加粗并新增前端径向高光圆点，播放进度一目了然；修复横岛高光圆点裁切与内屏镜头环对齐问题。\n- 按全封面与黑底模式精细化调整内外屏音浪尺寸比例，视觉更协调精致。\n\n### 锁屏通知隐私与在线歌词\n- 修复锁屏通知隐私过滤：严格遵循系统锁屏通知设置，隐藏敏感内容时紧凑胶囊保留占位提示、展开列表自动排除私密条目，关闭锁屏通知后胶囊自动隐藏。\n- 新增「在线歌词匹配」独立开关（默认开启，可随时在设置中关闭），优化无歌词时的状态提示，不再误报「纯音乐」。",
+  "sha256": "4729fc58cc5bb5bed524c28ed294dd665e60af675de22bde0f7fecccffa906c6",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.23/Duodao-3.23.apk",
+  "size": 2097465
 }
