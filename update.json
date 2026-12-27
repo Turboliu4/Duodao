@@ -1,10 +1,10 @@
 {
-  "versionCode": 351,
-  "versionName": "3.51",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.51/Duodao-3.51.apk",
-  "notes": "## 3.51\n\n### 问题修复\n- **负一屏右侧 Dock 打开与返回**：在负一屏点击右侧 Dock 栏常驻应用及最近应用时，改为原地平滑展开，上滑返回直接回到负一屏并精准落回对应槽位，消除打开抽搐、背景抖动与跳回第一屏。\n- **负一屏与资源库动画流畅度**：优化打开与返回过渡节奏，修复展开卡顿、返回缩块与偶发闪黑，并修复返回 App 资源库后背景短暂发黑跳亮的问题。\n- **负一屏玻璃边缘过渡**：修复滑到负一屏停稳后上下边缘展开时的抽搐跳动。",
-  "sha256": "5947537892bc804e4e5ce48e4071fb4bc71e82953885378094d76a2035788905",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.51/Duodao-3.51.apk",
-  "size": 3372267,
-  "version": "3.51"
+  "versionCode": 352,
+  "versionName": "3.52",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.52/Duodao-3.52.apk",
+  "notes": "## 3.52\n\n### 问题修复\n- **负一屏记住浏览位置**：滑动到 4×6 相片或下方卡片后，无论切回桌面、打开应用返回还是锁屏再亮屏，再次进入负一屏都会停留在上次的位置，不再自动回到顶部。\n- **4×6 相片与负一屏滑动**：修复 4×6 相片小组件更换图片后不刷新的问题；优化负一屏快速上下滑动的流畅度与边缘圆角截断效果，消除返回时的偶发白底、黑帧与误按闪暗。\n- **桌面文件夹与负一屏交互**：修复点开桌面文件夹后右滑误触呼出负一屏、点负一屏空白处误退回桌面的问题，并优化灵动岛变化后右侧 Dock 返回落位。\n- **横岛三合一显示**：修复横岛展开后右上角三合一状态胶囊异常跳到卡片下方的问题。",
+  "sha256": "13d29cd5ad849d7b6a9607e0ec8cd6aba1552636ef7265d42593703459642088",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.52/Duodao-3.52.apk",
+  "size": 3383771,
+  "version": "3.52"
 }
