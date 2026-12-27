@@ -1,10 +1,10 @@
 {
-  "versionCode": 350,
-  "versionName": "3.50",
-  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.50/Duodao-3.50.apk",
-  "notes": "## 3.50\n\n### 新增功能\n- **外屏横屏音乐锁屏**：外屏锁屏播放音乐时，横放手机即可自动切换为横屏音乐锁屏样式，方便横放在桌面欣赏。\n- **3D 设置小手机双侧边缘返回**：在 3D 小手机的设置与历史更新等二级页面中，支持左侧边缘右滑和右侧边缘左滑返回上一级或收回到小手机桌面。\n\n### 问题修复\n- **负一屏与 App 资源库开启动画**：对齐原生打开与返回手感，点击负一屏桌面图标、大文件夹图标及资源库图标均可原地展开、快速上滑跟手返回，消除悬停卡滞、抽搐及返回落位偏移。\n- **负一屏滑动与连续切换**：恢复小组件栏无缝惯性滑动，修复刚返回桌面立刻滑开负一屏或连续开关应用时的闪白、图标残留与误触。\n- **3D 小手机历史更新页面**：修复入口图标缺失，改为在小手机内带过渡动画直接展开。",
-  "sha256": "dadc0f204e4d534e99aea647c3613d974704cc05df48d48ad2b0d2379fbd4214",
-  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.50/Duodao-3.50.apk",
-  "size": 3368173,
-  "version": "3.50"
+  "versionCode": 351,
+  "versionName": "3.51",
+  "url": "https://github.com/Turboliu4/Duodao/releases/download/v3.51/Duodao-3.51.apk",
+  "notes": "## 3.51\n\n### 问题修复\n- **负一屏右侧 Dock 打开与返回**：在负一屏点击右侧 Dock 栏常驻应用及最近应用时，改为原地平滑展开，上滑返回直接回到负一屏并精准落回对应槽位，消除打开抽搐、背景抖动与跳回第一屏。\n- **负一屏与资源库动画流畅度**：优化打开与返回过渡节奏，修复展开卡顿、返回缩块与偶发闪黑，并修复返回 App 资源库后背景短暂发黑跳亮的问题。\n- **负一屏玻璃边缘过渡**：修复滑到负一屏停稳后上下边缘展开时的抽搐跳动。",
+  "sha256": "5947537892bc804e4e5ce48e4071fb4bc71e82953885378094d76a2035788905",
+  "apkUrl": "https://github.com/Turboliu4/Duodao/releases/download/v3.51/Duodao-3.51.apk",
+  "size": 3372267,
+  "version": "3.51"
 }
