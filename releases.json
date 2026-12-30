@@ -1,7 +1,16 @@
 {
   "repo": "Turboliu4/Duodao",
-  "count": 39,
+  "count": 40,
   "releases": [
+    {
+      "tag": "v3.67",
+      "name": "Duodao 3.67",
+      "date": "2026-12-30",
+      "prerelease": false,
+      "url": "https://github.com/Turboliu4/Duodao/releases/tag/v3.67",
+      "apk": "https://github.com/Turboliu4/Duodao/releases/download/v3.67/Duodao-3.67.apk",
+      "body": "## 3.67\n\n### 新增功能\n- **应用收回与从灵动岛打开飞行动画（iPhone Duo）**：支持将音乐、计时器等运行在灵动岛上的应用按原版轨迹、倾斜、弯曲与模糊曲线收回灵动岛，并支持点击灵动岛时应用从岛后丝滑飞出展开（约 0.47 秒铺满，打开中途上滑可顺势收回岛内）；在设置中通过「应用收回灵动岛动画（iPhone Duo）」统一开关控制。\n\n### 问题修复\n- **灵动岛飞行打开稳定性**：修复 SystemUI 重启后首次从灵动岛打开不触发飞行动画的问题；修复应用尚未绘制出首帧内容时出现透明空跑的问题，改为捕获到有效画面后再起飞并在飞行途中实时刷新，超 0.45 秒未出图自动回退系统原生动画。\n- **双屏与过渡细节**：内屏横屏与外屏均已适配计时岛、音乐岛打开与收回飞行动画，结尾交接无闪烁。"
+    },
     {
       "tag": "v3.63",
       "name": "Duodao 3.63",
