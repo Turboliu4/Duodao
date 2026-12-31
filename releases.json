@@ -1,7 +1,16 @@
 {
   "repo": "Turboliu4/Duodao",
-  "count": 40,
+  "count": 41,
   "releases": [
+    {
+      "tag": "v3.69",
+      "name": "Duodao 3.69",
+      "date": "2026-12-31",
+      "prerelease": false,
+      "url": "https://github.com/Turboliu4/Duodao/releases/tag/v3.69",
+      "apk": "https://github.com/Turboliu4/Duodao/releases/download/v3.69/Duodao-3.69.apk",
+      "body": "## 3.69\n\n### 新增与适配\n- **新版系统桌面适配**：新增适配新版小米系统桌面（1675），同步优化桌面编辑完成按钮与布局兼容。\n- **状态胶囊时间位置记忆**：返回桌面时状态胶囊时间位置自动记忆，重启 SystemUI 后首次返回也能直接落在灵动岛下方、不再被岛遮挡，并加快横排时间与圆环退场节奏。\n\n### 问题修复\n- **灵动岛音乐与飞行动画**：修复音乐岛波形异常、圆点卡住、进度环与背景底图显示问题；优化应用切屏与灵动岛打开/收回飞行衔接。\n- **控制中心与通知中心**：修复控制中心展开/收起偶发闪烁，优化网络卡片与多页切换显示效果。"
+    },
     {
       "tag": "v3.67",
       "name": "Duodao 3.67",
