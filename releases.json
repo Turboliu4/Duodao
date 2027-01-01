@@ -1,7 +1,16 @@
 {
   "repo": "Turboliu4/Duodao",
-  "count": 41,
+  "count": 42,
   "releases": [
+    {
+      "tag": "v3.70",
+      "name": "Duodao 3.70",
+      "date": "2027-01-01",
+      "prerelease": false,
+      "url": "https://github.com/Turboliu4/Duodao/releases/tag/v3.70",
+      "apk": "https://github.com/Turboliu4/Duodao/releases/download/v3.70/Duodao-3.70.apk",
+      "body": "## 3.70\n\n### 问题修复\n- **通知中心一键删除残留**：修复点击一键删除后，部分带灵动岛标记的通知（如下载完成等）在通知中心消失但系统仍残留、导致胶囊图标与锁屏底部横条关不掉的问题；常驻通知与同时到达的新消息不受影响。\n- **浅色页面返回过渡**：修复从浅色应用返回桌面时，横排时间灰色底板比文字晚一两帧才消失的闪烁瑕疵。"
+    },
     {
       "tag": "v3.69",
       "name": "Duodao 3.69",
